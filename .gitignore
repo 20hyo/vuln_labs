@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# local overrides / secrets (never commit real credentials)
+.env
+.env.*
+*.log
